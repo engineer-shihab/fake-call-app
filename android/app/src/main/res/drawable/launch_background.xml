@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- سبلاش كلاسيكي (windowBackground): أوبسيديان + الشعار في المنتصف.
+     يعمل على كل الإصدارات؛ شعار splash_mark.png موجود بكل الكثافات في drawable-*dpi. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/app_obsidian" />
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/splash_mark" />
+    </item>
+</layer-list>

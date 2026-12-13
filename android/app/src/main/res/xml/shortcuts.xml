@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- اختصار ثابت: يستخدم التأخير المحفوظ في الإعدادات (بدون extra = استخدم المحفوظ) -->
+    <shortcut
+        android:shortcutId="quick_call"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_call"
+        android:shortcutShortLabel="@string/shortcut_quick_short"
+        android:shortcutLongLabel="@string/shortcut_quick_long">
+        <intent
+            android:action="com.example.fake_call_app.action.QUICK_CALL"
+            android:targetPackage="com.example.fake_call_app"
+            android:targetClass="com.example.fake_call_app.QuickCallActivity" />
+    </shortcut>
+</shortcuts>

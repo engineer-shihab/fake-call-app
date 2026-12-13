@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ثيم شاشة المكالمة الواردة (CallActivity): محايد عن قصد — بلا شعار ولا هوية.
+         اللون يطابق scaffoldBackgroundColor في buildCallTheme() (lib/theme.dart). -->
+    <color name="call_bg">#FF111111</color>
+
+    <!-- يظهر فور فتح CallActivity ويبقى حتى يرسم Flutter أول إطار: خلفية سادة فقط -->
+    <style name="CallLaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/call_bg</item>
+        <item name="android:statusBarColor">@color/call_bg</item>
+        <item name="android:navigationBarColor">@color/call_bg</item>
+    </style>
+
+    <!-- يُطبَّق بعد بدء Flutter ويحدد لون النافذة خلف واجهة Flutter -->
+    <style name="CallNormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/call_bg</item>
+        <item name="android:statusBarColor">@color/call_bg</item>
+        <item name="android:navigationBarColor">@color/call_bg</item>
+    </style>
+</resources>

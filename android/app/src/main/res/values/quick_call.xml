@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ويدجت الشاشة الرئيسية والاختصارات (المرحلة 2) -->
+    <string name="widget_title">مكالمة سريعة</string>
+    <string name="widget_desc">ضغطة واحدة لبدء مكالمة وهمية بالتأخير المحفوظ في الإعدادات</string>
+    <string name="shortcut_quick_short">مكالمة سريعة</string>
+    <string name="shortcut_quick_long">مكالمة وهمية سريعة</string>
+    <color name="quick_text">#FFF4EFE6</color>
+    <color name="quick_gold">#FFD4AF6A</color>
+    <color name="quick_surface">#FF17171E</color>
+    <color name="quick_border">#47D4AF6A</color>
+</resources>

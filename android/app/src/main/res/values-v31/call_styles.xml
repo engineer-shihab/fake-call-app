@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- أندرويد 12+: النظام يرسم سبلاش خاصاً به (أيقونة التطبيق) عند فتح الـ Activity.
+         نجعل خلفيته #111111 وأيقونته شفافة تماماً حتى لا يظهر شعار التطبيق.
+         (لا يمكن إلغاء السبلاش بالكامل على 12+، لكنه يصبح غير مرئي.) -->
+    <style name="CallLaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/call_bg</item>
+        <item name="android:windowSplashScreenBackground">@color/call_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/call_splash_empty</item>
+        <item name="android:statusBarColor">@color/call_bg</item>
+        <item name="android:navigationBarColor">@color/call_bg</item>
+    </style>
+    <style name="CallNormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/call_bg</item>
+        <item name="android:statusBarColor">@color/call_bg</item>
+        <item name="android:navigationBarColor">@color/call_bg</item>
+    </style>
+</resources>

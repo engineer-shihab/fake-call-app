@@ -1,0 +1,42 @@
+name: fake_call_app
+description: محاكاة مكالمة واردة ورسالة نصية وهمية (Flutter، أندرويد)
+publish_to: "none"
+version: 1.1.8+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  shared_preferences: ^2.2.3
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ── الخط (اختياري) ──────────────────────────────────────────
+  # 1) ضع ملفات IBM Plex Sans Arabic الأربعة داخل assets/fonts/
+  # 2) أزل علامة # من الأسطر التالية (احذفها من كل سطر بالقسم)
+  # 3) نفّذ flutter pub get ثم أوقف التطبيق وأعد تشغيله بالكامل (Stop ثم Run)
+  # إن لم تضف الملفات اترك القسم معطّلاً: يستخدم التطبيق خط النظام تلقائياً.
+  #
+  fonts:
+   - family: IBMPlexSansArabic
+     fonts:
+       - asset: assets/fonts/IBMPlexSansArabic-Regular.ttf
+       - asset: assets/fonts/IBMPlexSansArabic-Medium.ttf
+         weight: 500
+       - asset: assets/fonts/IBMPlexSansArabic-SemiBold.ttf
+         weight: 600
+       - asset: assets/fonts/IBMPlexSansArabic-Bold.ttf
+         weight: 700

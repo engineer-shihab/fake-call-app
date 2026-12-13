@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- التطبيق داكن دائماً (لا يتبع وضع النظام)، لذلك لا يوجد values-night.
+         LaunchTheme: يظهر فور بدء العملية (السبلاش الكلاسيكي: خلفية أوبسيديان + الشعار)
+         ويبقى حتى يرسم Flutter أول إطار. -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+        <item name="android:statusBarColor">@color/app_obsidian</item>
+        <item name="android:navigationBarColor">@color/app_obsidian</item>
+    </style>
+    <!-- NormalTheme: يُطبَّق بعد بدء Flutter ويحدد لون النافذة خلف واجهة Flutter.
+         كان سابقاً ?android:colorBackground (أبيض في وضع النهار ⇒ وميض أبيض)،
+         والآن أوبسيديان ثابت. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/app_obsidian</item>
+        <item name="android:statusBarColor">@color/app_obsidian</item>
+        <item name="android:navigationBarColor">@color/app_obsidian</item>
+    </style>
+</resources>
